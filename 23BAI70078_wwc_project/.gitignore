@@ -1,0 +1,19 @@
+# Java/Spring Boot
+demo/target/
+demo/.mvn/
+demo/mvnw
+demo/mvnw.cmd
+
+# React
+frontend/event-frontend/node_modules/
+frontend/event-frontend/build/
+frontend/event-frontend/.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
